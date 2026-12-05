@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#000000" />
+    <meta name="description" content="An independent creative developer's exploration of code, motion and emergent form. An interactive particle sculpture." />
+    <title>Unformed — Independent Creative Developer</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preload" href="/fonts/InterVariable.woff2" as="font" type="font/woff2" crossorigin />
+  </head>
+  <body>
+    <main class="installation" aria-label="Unformed interactive particle installation">
+      <div id="scene" class="scene" role="img" aria-label="A slowly evolving monochrome sculpture made of thousands of particles. Move your pointer or touch to gently disperse its surface."></div>
+      <div id="scene-message" class="scene-message" role="status" hidden></div>
+
+      <header class="masthead">
+        <a class="identity" href="https://t.me/ramuuma" target="_blank" aria-label="Unformed home">Ana M.<br />Independent<br />creative developer<span class="identity-mark" aria-hidden="true">®</span></a>
+        <p class="header-note">Code as a material<br />Motion as a language</p>
+        <button id="info-toggle" class="text-button info-toggle" type="button" aria-expanded="false" aria-controls="information">Information <span class="plus" aria-hidden="true"></span></button>
+      </header>
+
+      <aside id="information" class="information" hidden>
+        <p>Working at the intersection of design, code and the unexpected</p>
+        <p>This space is my living sketchbook. Three studies in form, built from individual points that move, gather and respond to your presence.</p>
+        <dl><div><dt>Medium</dt><dd>Creative development</dd></div><div><dt>Tools</dt><dd>Three.js / GLSL / GSAP</dd></div></dl>
+        <p class="information-note">An independent experiment. Always in process</p>
+      </aside>
+
+      <div class="study-meta technical"><span id="study-id">STUDY — 001</span><span id="study-category">CONTINUOUS FORM</span></div>
+      <div class="edge-label technical" aria-hidden="true">REALTIME GENERATIVE OBJECT</div>
+      <div class="object-note technical" aria-hidden="true"><span class="object-tick"></span><span id="particle-count">PARTICLE FIELD</span><span>NO FIXED STATE</span></div>
+
+      <section class="caption" aria-labelledby="page-title">
+        <div class="title-wrap"><h1 id="page-title">Unformed<span class="title-period">.</span></h1><p class="subtitle">An exploration of order & possibility</p></div>
+        <p class="interaction-hint"><span class="hint-line" aria-hidden="true"></span><span id="interaction-hint">Move closer<br /> Leave a little influence</span></p>
+      </section>
+
+      <footer class="controls">
+        <div class="study-selector" role="group" aria-label="Choose a particle study">
+          <button type="button" class="study-button is-active" data-study="0" aria-pressed="true"><span class="study-number">01</span><span>Continuum</span></button>
+          <button type="button" class="study-button" data-study="1" aria-pressed="false"><span class="study-number">02</span><span>Fold</span></button>
+          <button type="button" class="study-button" data-study="2" aria-pressed="false"><span class="study-number">03</span><span>Drift</span></button>
+        </div>
+        <p class="edition technical">AN ONGOING EXPERIMENT</p>
+        <button id="motion-toggle" class="text-button motion-toggle" type="button" aria-pressed="false" aria-label="Pause animation"><svg class="pause-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M4 2v8M8 2v8" /></svg><svg class="play-icon" width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m4 2 6 4-6 4Z" /></svg><span id="motion-label">Pause motion</span></button>
+      </footer>
+      <span class="sr-only" id="study-announcement" aria-live="polite"></span>
+      <noscript><p class="scene-message">Enable JavaScript to experience the particle sculpture.</p></noscript>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
