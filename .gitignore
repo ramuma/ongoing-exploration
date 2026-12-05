@@ -1,9 +1,35 @@
+# Dependencies and generated builds
 node_modules/
 dist/
-.DS_Store
+.vite/
+coverage/
+
+# Local test and design artifacts
 output/
 .playwright-cli/
 .impeccable/
+playwright-report/
+test-results/
+
+# Environment files and credentials (examples must contain placeholders only)
 .env
 .env.*
 !.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+.aws/
+.ssh/
+credentials.json
+credentials.*.json
+
+# Logs, editor state, and OS metadata
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
